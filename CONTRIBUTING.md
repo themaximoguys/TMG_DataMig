@@ -4,7 +4,7 @@ Thanks for your interest in MaxMig. Bug reports, fixes, new module configs, and 
 
 ## Reporting issues
 
-Open an issue at https://github.com/themaximoguys/TMG_MAXMIG/issues and include:
+Open an issue at https://github.com/themaximoguys/TMG_DataMig/issues and include:
 
 - the `migrate` command you ran (with credentials removed)
 - your Maximo / MAS version
