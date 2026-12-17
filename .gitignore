@@ -22,3 +22,16 @@ logs/
 # Plans/ is scratch; its published form lives in docs/DESIGN.md.
 Plans/
 MEMORY/
+
+# Secrets — never commit (keys, certificates, credentials, env files)
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+credentials*.json
+client_secret*.json
+service-account*.json
+.secrets/
+*.secret
