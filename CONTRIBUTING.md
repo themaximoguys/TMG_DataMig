@@ -15,6 +15,13 @@ Open an issue at https://github.com/themaximoguys/TMG_DataMig/issues and include
 ## Development setup
 
 ```bash
+tools/bootstrap.sh
+```
+
+This creates `.venv`, installs `maxmig` with the `dev` extras (uses `uv` if present, else pip), runs
+the unit tests and checks the `migrate` CLI starts. Manual equivalent:
+
+```bash
 python3 -m venv .venv
 ./.venv/bin/pip install -e ".[dev]"
 ./.venv/bin/python -m pytest tests/unit -v

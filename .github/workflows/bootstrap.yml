@@ -1,0 +1,25 @@
+name: Bootstrap
+
+on:
+  pull_request:
+  push:
+    branches: [main, develop]
+
+permissions:
+  contents: read
+
+jobs:
+  bootstrap:
+    name: Bootstrap + unit tests (Python ${{ matrix.python }})
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Bootstrap (same as tools/bootstrap.sh locally; offline, mocked HTTP)
+        run: tools/bootstrap.sh
